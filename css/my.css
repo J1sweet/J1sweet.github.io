@@ -1,0 +1,579 @@
+/* Here is your custom css styles. */
+
+/* 首页布局紧凑优化：确保博客名称、副标题、首页背景、导航菜单、个人头像、作者信息、三篇文章列表一屏完整展示 */
+.index-cover.hero-banner {
+    height: 270px !important;
+    min-height: 270px !important;
+    background-size: cover !important;
+    background-position: center 35% !important;
+}
+
+.index-cover.hero-banner .hero-container {
+    padding-top: 84px;
+}
+
+.index-cover.hero-banner .title {
+    font-size: 2.5rem !important;
+    line-height: 1.15em !important;
+    margin-bottom: 8px !important;
+}
+
+.index-cover.hero-banner .description {
+    font-size: 1.05rem !important;
+    color: #f5f5f5 !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.index-cover.hero-banner .hero-btns {
+    margin-top: 14px;
+}
+
+.index-cover.hero-banner .hero-btns .btn {
+    height: 32px;
+    line-height: 32px;
+    font-size: 13px;
+    padding: 0 18px;
+}
+
+.author-home-wrap {
+    max-width: 1200px;
+    margin-top: 16px;
+}
+
+.author-home-card {
+    display: flex;
+    align-items: center;
+    padding: 10px 22px;
+    margin: 0;
+    border-radius: 10px;
+    border-left: 5px solid #26a69a;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.author-home-avatar {
+    flex: 0 0 68px;
+    margin-right: 18px;
+}
+
+.author-avatar-img {
+    width: 68px;
+    height: 68px;
+    object-fit: cover;
+    object-position: center 22%;
+    border: 2px solid #26a69a;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.author-home-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.author-home-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.author-home-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #26a69a;
+}
+
+.author-home-career {
+    font-size: 14px;
+    color: #555;
+    background: #f0f7f6;
+    padding: 2px 10px;
+    border-radius: 12px;
+}
+
+.author-home-intro {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+article.articles {
+    margin-top: 14px;
+}
+
+article.articles .card {
+    margin: 0.4rem 0;
+}
+
+article.articles .card-image {
+    height: 115px;
+    overflow: hidden;
+    position: relative;
+}
+
+article.articles .card-image img.responsive-img {
+    height: 115px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+article.articles .card-image .card-title {
+    font-size: 15px !important;
+    line-height: 1.3em !important;
+    padding: 10px 14px !important;
+    font-weight: 600 !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+}
+
+article.articles .card-content.article-content {
+    padding: 10px 14px !important;
+}
+
+article.articles .article-content .summary {
+    font-size: 12.5px;
+    line-height: 1.5;
+    height: 38px;
+    -webkit-line-clamp: 2;
+    margin-bottom: 6px;
+}
+
+article.articles .publish-info {
+    font-size: 12px;
+}
+
+article.articles .card-action.article-tags {
+    padding: 6px 12px !important;
+    min-height: 34px;
+}
+
+article.articles .article-tags .chip {
+    font-size: 11px;
+    height: 22px;
+    line-height: 22px;
+    margin: 2px 4px 2px 0;
+    padding: 0 8px;
+}
+
+/* 文章正文表格清晰紧凑（用于数据样例展示） */
+.data-sample-table-wrap {
+    overflow-x: auto;
+    margin: 10px 0 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+}
+
+table.data-sample-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
+    background: #fff;
+}
+
+table.data-sample-table th {
+    background: #f2f6f7 !important;
+    color: #263238 !important;
+    font-weight: 600 !important;
+    padding: 5px 4px !important;
+    border-bottom: 2px solid #cfd8dc !important;
+    text-align: center !important;
+    white-space: nowrap;
+}
+
+table.data-sample-table td {
+    padding: 3px 4px !important;
+    border-bottom: 1px solid #eeeeee !important;
+    text-align: center !important;
+    white-space: nowrap;
+    color: #333 !important;
+}
+
+table.data-sample-table tbody tr:nth-child(even) td {
+    background: #fafcfd !important;
+}
+
+span.space-mark {
+    font-size: 10px;
+    line-height: 1.2;
+    color: #bf360c;
+    font-weight: 700;
+    background: #ffe0b2;
+    border: 1px solid #ffcc80;
+    border-radius: 3px;
+    padding: 0 2px;
+    margin-right: 2px;
+}
+
+span.nan-mark {
+    color: #90a4ae;
+    font-style: italic;
+}
+
+/* 修复 Matery 主题与 highlight.js v11 的样式冲突（.title 与 code top 偏移） */
+.article-content p > code,
+.article-content li > code,
+.article-content td > code,
+.article-content h2 > code,
+.article-content h3 > code,
+.article-content blockquote code {
+    position: relative !important;
+    top: auto !important;
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 0.88em !important;
+    line-height: 1.4 !important;
+    color: #c2255c !important;
+    background-color: #f1f3f5 !important;
+    border: 1px solid #e9ecef !important;
+    padding: 1px 5px !important;
+    border-radius: 4px !important;
+}
+
+figure.highlight {
+    margin: 12px 0 !important;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+figure.highlight table,
+.highlight table,
+.highlight tbody,
+.highlight tr {
+    border: none !important;
+    background: #272822 !important;
+    margin: 0 !important;
+}
+
+figure.highlight td,
+.highlight td {
+    border: none !important;
+    padding: 0 !important;
+    background: #272822 !important;
+}
+
+figure.highlight td.gutter {
+    width: 42px !important;
+    text-align: right !important;
+    padding-right: 10px !important;
+    padding-left: 8px !important;
+    color: #75715e !important;
+    background: #21211d !important;
+    vertical-align: top;
+}
+
+figure.highlight td.code {
+    width: 100%;
+    padding: 10px 14px !important;
+}
+
+figure.highlight pre,
+.highlight pre,
+figure.highlight code,
+.highlight code,
+.highlight pre span,
+.highlight code span {
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    top: auto !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+figure.highlight pre {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow-x: auto !important;
+}
+
+.highlight .gutter,
+.highlight .line {
+    color: #e8eaf6 !important;
+}
+
+.highlight td.gutter .line {
+    color: #8a8a78 !important;
+}
+
+.highlight .keyword { color: #66d9ef !important; }
+.highlight .string { color: #e6db74 !important; }
+.highlight .comment { color: #a59f85 !important; font-style: italic !important; }
+.highlight .title { color: #a6e22e !important; }
+.highlight .params { color: #fd971f !important; }
+.highlight .built_in { color: #66d9ef !important; }
+.highlight .number { color: #ae81ff !important; }
+
+/* 防止主题 generic table 样式影响代码块 */
+article table.data-sample-table td,
+article table.data-sample-table th {
+    position: static;
+}
+
+/* 修复 Matery 主题与 highlight.js v11 的样式冲突（.title 与 code top 偏移） */
+.article-content p > code,
+.article-content li > code,
+.article-content td > code,
+.article-content h2 > code,
+.article-content h3 > code,
+.article-content blockquote code {
+    position: relative !important;
+    top: auto !important;
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 0.88em !important;
+    line-height: 1.4 !important;
+    color: #c2255c !important;
+    background-color: #f1f3f5 !important;
+    border: 1px solid #e9ecef !important;
+    padding: 1px 5px !important;
+    border-radius: 4px !important;
+}
+
+figure.highlight {
+    margin: 12px 0 !important;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+figure.highlight table,
+.highlight table,
+.highlight tbody,
+.highlight tr {
+    border: none !important;
+    background: #272822 !important;
+    margin: 0 !important;
+}
+
+figure.highlight td,
+.highlight td {
+    border: none !important;
+    padding: 0 !important;
+    background: #272822 !important;
+}
+
+figure.highlight td.gutter {
+    width: 42px !important;
+    text-align: right !important;
+    padding-right: 10px !important;
+    padding-left: 8px !important;
+    color: #75715e !important;
+    background: #21211d !important;
+    vertical-align: top;
+}
+
+figure.highlight td.code {
+    width: 100%;
+    padding: 10px 14px !important;
+}
+
+figure.highlight pre,
+.highlight pre,
+figure.highlight code,
+.highlight code,
+.highlight pre span,
+.highlight code span {
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    top: auto !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+figure.highlight pre {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow-x: auto !important;
+}
+
+.highlight .gutter,
+.highlight .line {
+    color: #e8eaf6 !important;
+}
+
+.highlight td.gutter .line {
+    color: #8a8a78 !important;
+}
+
+.highlight .keyword { color: #66d9ef !important; }
+.highlight .string { color: #e6db74 !important; }
+.highlight .comment { color: #a59f85 !important; font-style: italic !important; }
+.highlight .title { color: #a6e22e !important; }
+.highlight .params { color: #fd971f !important; }
+.highlight .built_in { color: #66d9ef !important; }
+.highlight .number { color: #ae81ff !important; }
+
+/* 防止主题 generic table 样式影响代码块 */
+article table.data-sample-table td,
+article table.data-sample-table th {
+    position: static;
+}
+
+/* 正文 (#articleContent) 行内代码样式修正，覆盖 matery.css 中 code 的 top:13px 偏移 */
+#articleContent p code,
+#articleContent li code,
+#articleContent td code,
+#articleContent th code,
+#articleContent h2 code,
+#articleContent h3 code,
+#articleContent h4 code,
+#articleContent blockquote code {
+    position: relative !important;
+    top: auto !important;
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 0.86em !important;
+    line-height: 1.4 !important;
+    color: #c2255c !important;
+    background-color: #f3f4f6 !important;
+    border: 1px solid #e5e7eb !important;
+    padding: 1px 5px !important;
+    border-radius: 4px !important;
+}
+
+.post-cover .post-title {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    font-size: 2.2rem !important;
+    font-weight: 500 !important;
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.post-cover .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+/* 正文 (#articleContent) 行内代码样式修正，覆盖 matery.css 中 code 的 top:13px 偏移 */
+#articleContent p code,
+#articleContent li code,
+#articleContent td code,
+#articleContent th code,
+#articleContent h2 code,
+#articleContent h3 code,
+#articleContent h4 code,
+#articleContent blockquote code {
+    position: relative !important;
+    top: auto !important;
+    font-family: Consolas, Monaco, 'Courier New', monospace !important;
+    font-size: 0.86em !important;
+    line-height: 1.4 !important;
+    color: #c2255c !important;
+    background-color: #f3f4f6 !important;
+    border: 1px solid #e5e7eb !important;
+    padding: 1px 5px !important;
+    border-radius: 4px !important;
+}
+
+.post-cover .post-title {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    font-size: 2.2rem !important;
+    font-weight: 500 !important;
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.post-cover .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+/* 去除代码块装饰圆点与悬浮目录按钮，确保长截图干净完整 */
+.code-area::before,
+.code-area::after {
+    display: none !important;
+    content: none !important;
+}
+
+#floating-toc-btn {
+    display: none !important;
+}
+
+/* 覆盖 #articleContent 全局 min-width:80px 与 display:block，确保 11 列+序号完整在一屏宽度内显示 */
+#articleContent table.data-sample-table {
+    display: table !important;
+    table-layout: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    font-size: 12px !important;
+    margin: 0 !important;
+}
+
+#articleContent table.data-sample-table thead {
+    background-color: #eef4f5 !important;
+}
+
+#articleContent table.data-sample-table th,
+#articleContent table.data-sample-table td {
+    min-width: 0 !important;
+    width: auto !important;
+    padding: 4px 4px !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    white-space: nowrap !important;
+    border: 1px solid #e5ecee !important;
+}
+
+#articleContent table.data-sample-table th {
+    font-weight: 600 !important;
+    color: #263238 !important;
+}
+
+#articleContent table.data-sample-table th:first-child,
+#articleContent table.data-sample-table td:first-child {
+    width: 32px !important;
+    color: #78909c !important;
+}
+
+/* 覆盖 #articleContent 全局 min-width:80px 与 display:block，确保 11 列+序号完整在一屏宽度内显示 */
+#articleContent table.data-sample-table {
+    display: table !important;
+    table-layout: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    font-size: 12px !important;
+    margin: 0 !important;
+}
+
+#articleContent table.data-sample-table thead {
+    background-color: #eef4f5 !important;
+}
+
+#articleContent table.data-sample-table th,
+#articleContent table.data-sample-table td {
+    min-width: 0 !important;
+    width: auto !important;
+    padding: 4px 4px !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    white-space: nowrap !important;
+    border: 1px solid #e5ecee !important;
+}
+
+#articleContent table.data-sample-table th {
+    font-weight: 600 !important;
+    color: #263238 !important;
+}
+
+#articleContent table.data-sample-table th:first-child,
+#articleContent table.data-sample-table td:first-child {
+    width: 32px !important;
+    color: #78909c !important;
+}
